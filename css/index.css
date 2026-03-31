@@ -1,0 +1,143 @@
+body{
+    height: 100vh;
+    background-color: #f0f0f0;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 10px 10px 10px -2px #969696;
+    border-radius: 10px;
+    max-width: 500px;
+    width: 90%;
+    height: 80vh;
+    margin: 50px;
+    justify-content: space-between;
+}
+
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #afafaf;
+    width: 100%;
+}
+
+.header h1{
+
+}
+
+.header span{
+    background-color: #006eff;
+    color: white;
+    padding: 7px 10px;
+    border-radius: 10px;
+}
+
+.main{
+    display: flex;
+    padding: 15px;
+    gap: 20px;
+    border-bottom: 1px solid #afafaf;
+}
+
+.main input{
+    max-width: 300px;
+    width: 300px;
+    height: 30px;
+}
+
+.main button{
+    background-color: #006eff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+
+.tasks{
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    border-bottom: 1px solid #afafaf;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.task{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.task-left{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+}
+
+.task input{
+    display: none;
+}
+
+.checkmark{
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background-color: #ebebeb;
+    border: 1px solid ;
+    cursor: pointer;
+}
+
+.task button{
+    background-color: transparent;
+    border: none;
+}
+
+.task img{
+    height: 20px;
+    width: 20px;
+}
+
+.botones{
+    padding: 15px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    box-sizing: border-box;
+}
+
+.botones button{
+    background-color: #d6d6d6;
+    color: #000000;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 10px;
+}
+
+/*Tarea completada*/
+.task.completada p {
+    text-decoration: line-through;
+    color: #afafaf;
+}
+
+.task.completada .checkmark {
+    background-color: #006eff;
+    border-color: #006eff;
+}
+
+.botones button.activo {
+    background-color: #0047aa;
+    color: white;
+}
